@@ -1,0 +1,22 @@
+{
+    "Records": [
+        {
+            "EventSource": "aws:sns",
+            "EventVersion": "1.0",
+            "EventSubscriptionArn": "arn:aws:sns:eu-central-1:302838002127:landingzone-central-platform-events-critical:b349a492-c198-4a49-811a-fbfe040bdd8d",
+            "Sns": {
+                "Type": "Notification",
+                "MessageId": "768795a1-f747-55fb-b95c-f6d7ff72228b",
+                "TopicArn": "arn:aws:sns:eu-central-1:302838002127:landingzone-central-platform-events-critical",
+                "Message": "{\n    \"AccountName\": \"gn-kcc-dev\",\n    \"Environment\": \"development\",\n    \"Title\": \"EC2.19 Security groups should not allow unrestricted access to ports with high risk\",\n    \"Severity\": \"CRITICAL\",\n    \"ControlId\": \"EC2.19\",\n    \"AccountId\": \"111035763707\",\n    \"Region\": \"eu-central-1\",\n    \"Description\": \"This control checks whether unrestricted incoming traffic for an Amazon EC2 security group is accessible to the specified ports [3389, 20, 23, 110, 143, 3306, 8080, 1433, 9200, 9300, 25, 445, 135, 21, 1434, 4333, 5432, 5500, 5601, 22, 3000, 5000, 8088, 8888] that are considered to be high risk. This control fails if any of the rules in a security group allow ingress traffic from '0.0.0.0/0' or '::/0' to those ports.\",\n    \"WorkflowState\": \"NEW\",\n    \"Compliance\": {\n        \"Status\": \"FAILED\",\n        \"SecurityControlId\": \"EC2.19\",\n        \"AssociatedStandards\": [\n            {\n                \"StandardsId\": \"standards/aws-foundational-security-best-practices/v/1.0.0\"\n            }\n        ]\n    },\n    \"Resources\": [\n        {\n            \"Partition\": \"aws\",\n            \"Owner\": {\n                \"Account\": {\n                    \"Id\": \"111035763707\"\n                }\n            },\n            \"Type\": \"AwsEc2SecurityGroup\",\n            \"Details\": {\n                \"AwsEc2SecurityGroup\": {\n                    \"GroupName\": \"launch-wizard-1\",\n                    \"OwnerId\": \"111035763707\",\n                    \"VpcId\": \"vpc-0eae342aab3d8c00c\",\n                    \"IpPermissions\": [\n                        {\n                            \"FromPort\": 22,\n                            \"ToPort\": 22,\n                            \"IpProtocol\": \"tcp\",\n                            \"IpRanges\": [\n                                {\n                                    \"CidrIp\": \"0.0.0.0/0\"\n                                }\n                            ]\n                        }\n                    ],\n                    \"IpPermissionsEgress\": [\n                        {\n                            \"IpProtocol\": \"-1\",\n                            \"IpRanges\": [\n                                {\n                                    \"CidrIp\": \"0.0.0.0/0\"\n                                }\n                            ]\n                        }\n                    ],\n                    \"GroupId\": \"sg-066a8847d41e6f6bf\"\n                }\n            },\n            \"Region\": \"eu-central-1\",\n            \"Id\": \"arn:aws:ec2:eu-central-1:111035763707:security-group/sg-066a8847d41e6f6bf\",\n            \"Provider\": \"AWS\"\n        }\n    ]\n}",
+                "Timestamp": "2026-11-17T07:44:53.124Z",
+                "SignatureVersion": "1",
+                "Signature": "v6LwVJ9OgLTvT4HqALJcrQjocYjZOnQX1Dhper6HuoCGhgSwAguesKxQojaqY6Ou/XznQt3nz+wES0+8Upj1pkQ8U/ZtL+JDbEDs3Lq60k0cMWM08CD1u4qBlskDT3p4fbCYN+goQTXh8nxPYxnbFDT//KlM5zF35o9g7JwUNt8QtcXWtVHBgD0qXlGXQnZTdNS1/kTZ7pLUbmS693J3B2zdtUtCsiz6DFF2tevXKRiR60P3ZzbaLEx2HUaU6w4wdBgpGXiTANq9DRRF8FYTu6wxdEJtOOa39hw8d2elYIyaXeSOLc/NwezQ68Kc06GGu5r9G5wjbCRCm0h3qR2HBA==",
+                "SigningCertUrl": "https://sns.eu-central-1.amazonaws.com/SimpleNotificationService-1e59c4574facfe41babdb2d652f8ebef.pem",
+                "Subject": "SecurityHub - gn-kcc-dev - EC2.19",
+                "UnsubscribeUrl": "https://sns.eu-central-1.amazonaws.com/?Action=Unsubscribe&SubscriptionArn=arn:aws:sns:eu-central-1:302838002127:landingzone-central-platform-events-critical:b349a492-c198-4a49-811a-fbfe040bdd8d",
+                "MessageAttributes": {}
+            }
+        }
+    ]
+}
