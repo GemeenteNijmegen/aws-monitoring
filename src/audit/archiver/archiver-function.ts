@@ -17,7 +17,7 @@ export class ArchiverFunction extends lambda.Function {
     super(scope, id, {
       description: 'src/audit/archiver/archiver.lambda.ts',
       ...props,
-      runtime: new lambda.Runtime('nodejs24.x', lambda.RuntimeFamily.NODEJS),
+      runtime: new lambda.Runtime('nodejs24.x', lambda.RuntimeFamily.NODEJS, { supportsInlineCode: true }),
       handler: 'index.handler',
       code: lambda.Code.fromAsset(path.join(__dirname, '../../../assets/audit/archiver/archiver.lambda')),
     });

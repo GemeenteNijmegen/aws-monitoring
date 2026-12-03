@@ -17,7 +17,7 @@ export class SecurityHubActionsReceiverFunction extends lambda.Function {
     super(scope, id, {
       description: 'src/securityHubActions/receiver/securityHubActionsReceiver.lambda.ts',
       ...props,
-      runtime: new lambda.Runtime('nodejs24.x', lambda.RuntimeFamily.NODEJS),
+      runtime: new lambda.Runtime('nodejs24.x', lambda.RuntimeFamily.NODEJS, { supportsInlineCode: true }),
       handler: 'index.handler',
       code: lambda.Code.fromAsset(path.join(__dirname, '../../../assets/securityHubActions/receiver/securityHubActionsReceiver.lambda')),
     });
