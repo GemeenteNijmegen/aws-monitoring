@@ -197,6 +197,7 @@ export const deploymentEnvironments: { [key: string]: Configuration } = {
     environmentName: 'production',
     pipelineStackCdkName: 'aws-monitoring-prod',
     deployAuditSlackbot: true,
+    securityHubActionsUserGroupId: 'S0CH951QEAY',
     healthGrouping: {
       enabled: false,
     },
