@@ -67,4 +67,8 @@ const project = new GemeenteNijmegenCdkApp({
   },
 });
 project.tasks.tryFind('cfn-lint')?.reset('cfn-lint cdk.out/**/*.template.json -i W3005 W2001 W3696');
+// to resolve "On December 2, 2026, GitHub will enforce the default policy for affected repositories that were using the default pull_request_target policy before general availability."
+const autoMerge = project.github?.tryFindWorkflow('auto-merge')?.file;
+autoMerge?.addOverride('on.pull_request', { types: ['labeled', 'opened', 'synchronize', 'reopened', 'ready_for_review'] });
+autoMerge?.addDeletionOverride('on.pull_request_target');
 project.synth();
